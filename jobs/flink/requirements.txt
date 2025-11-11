@@ -1,0 +1,18 @@
+# Flink dependencies (optional - not used in current implementation)
+# apache-flink==1.18.1
+# apache-flink-libraries==1.18.1
+# pyflink==1.18.1
+
+# Required dependencies
+confluent-kafka==2.3.0
+confluent-kafka[avro]==2.3.0
+psycopg2-binary==2.9.9
+redis==5.0.0
+pyyaml==6.0.1
+python-dotenv==1.0.0
+requests==2.31.0
+numpy==1.24.3
+pyarrow==14.0.1
+
+
+

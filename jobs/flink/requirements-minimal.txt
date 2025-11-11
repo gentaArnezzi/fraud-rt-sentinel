@@ -1,0 +1,7 @@
+# Minimal requirements for load_rules.py
+# This file contains only the dependencies needed to load rules into the database
+# Use this when the full requirements.txt installation fails due to memory issues
+
+pyyaml==6.0.1
+psycopg2-binary==2.9.9
+

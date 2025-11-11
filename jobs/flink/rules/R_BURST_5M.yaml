@@ -1,0 +1,24 @@
+id: R_BURST_5M
+name: Burst Activity 5m
+version: 1
+enabled: true
+enrich:
+  features:
+    - name: tx_count_5m_by_card
+      source: redis
+      key: "card:{card_id}:count_5m"
+      type: count
+      window_sec: 300
+when:
+  any:
+    - field: tx_count_5m_by_card
+      op: ">"
+      value: 8
+then:
+  severity: high
+  score: 0.85
+  actions:
+    - type: emit_alert
+
+
+

@@ -1,0 +1,24 @@
+id: R_HIGH_AMOUNT_CRYPTO
+name: High Amount on Crypto Merchants
+version: 3
+enabled: true
+when:
+  all:
+    - field: amount
+      op: ">"
+      value: 50000000
+    - field: is_crypto_merchant
+      op: "=="
+      value: true
+then:
+  severity: critical
+  score: 0.95
+  actions:
+    - type: emit_alert
+    - type: throttle
+      key: card_id
+      window_sec: 30
+      limit: 1
+
+
+
